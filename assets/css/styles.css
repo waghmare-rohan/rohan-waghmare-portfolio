@@ -678,7 +678,7 @@ textarea:focus {
 .journey-article-2 {
   height: 100%;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 16px;
   border-radius: 12px;
   border-color: rgb(0 109 57 / 1);
